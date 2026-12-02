@@ -49,15 +49,11 @@ There are two ways to do this, depending on how your team wants to operate.
 
 ### Automatic Bridging
 
-Your treasury can receive funds from public blockchains through a temporary account and automatically bridge them to the private shard.
+Your treasury can receive funds from public blockchains through a deposit address and automatically bridge them to the private shard.
 
-Furthermore, using a unique deposit address for each transfer makes it harder for external observers to link multiple deposits, wallets, or counterparties to the same treasury, which provides additional privacy.
+The deposit address does not change, so you can reuse it for every deposit.
 
-![Deposit through a temporary address](/assets/docs/confidential/single-use-address.webp)
-
-<Warning>
-  Temporary deposit addresses are single-use and remain valid for 14 days. If the address expires, create a new one before sending funds.
-</Warning>
+![Deposit address](/assets/docs/confidential/deposit-address.webp)
 
 
 <div style={{height: "10px"}} />
@@ -111,7 +107,7 @@ destination blockchain.
 </Accordion>
 
 <Accordion title="How do I fund a confidential treasury?">
-  To deposit funds into a confidential treasury, you can either use [**near.com**](https://near.com/) and [fund the treasury's account](/guides/funding-confidential-treasuries) through a confidential account there, or let NEAR Business generate a temporary deposit address and bridge the funds for you.
+  To deposit funds into a confidential treasury, you can either use [**near.com**](https://near.com/) and [fund the treasury's account](/guides/funding-confidential-treasuries) through a confidential account there, or let NEAR Business give you a deposit address and bridge the funds for you.
 </Accordion>
 
 <Accordion title="Are payments from a confidential treasury private?">

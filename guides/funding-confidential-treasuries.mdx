@@ -10,22 +10,20 @@ For teams that want to manage the bridging process themselves, this guide explai
 <Tip>
   If you do not want to interact with [near.com](https://near.com/) or manage private accounts, you can use the automatic bridging flow in NEAR Business.
 
-  Use the **`Receive`** button in your confidential treasury's dashboard to generate a temporary deposit address, then send the funds from any external wallet to that address.
+  Use the **`Receive`** button in your confidential treasury's dashboard to get your treasury's deposit address, then send the funds from any external wallet to that address.
 
-  Temporary deposit addresses are single-use and remain valid for 14 days. Create a new one if the address expires before you send the funds.
+  The deposit address does not change, so you can reuse it for every deposit.
 </Tip>
 
 ---
 
 ## Get Your Address
 
-Click **`Receive`** in your confidential treasury's [dashboard](https://business.near.com/), then select **`From confidential user`**.
+Click **`Receive`** in your confidential treasury's [dashboard](https://business.near.com/), then select **`near.com`** as the network.
 
-![NEAR Business Receive screen](/assets/docs/confidential/nb-receive.webp)
+You will see the `near.com` address of your confidential treasury. Copy this address, as you will need it to send funds from your [near.com](https://near.com/) account.
 
-You will see a deposit address for your confidential treasury. Copy this address, as you will need it to send funds from your [near.com](https://near.com/) account.
-
-![NEAR Business confidential treasury address](/assets/docs/confidential/nb-private-address.webp)
+![NEAR Business near.com address](/assets/docs/confidential/nb-near-com-address.webp)
 
 ---
 
@@ -49,7 +47,7 @@ Once the deposit is complete, return to the home screen and send the funds to th
 
 ![Sending funds to another near.com account](/assets/docs/confidential/near-com-another-near-account.webp)
 
-Select the token you want to send and enter the treasury's account ID as the destination. Once it completes, you will see the funds in your confidential treasury's [dashboard](https://business.near.com), ready to use for payments and swaps.
+Select the token you want to send and enter the treasury's `near.com` address you copied earlier as the destination, including the `nearcom:` prefix. Once it completes, you will see the funds in your confidential treasury's [dashboard](https://business.near.com), ready to use for payments and swaps.
 
 <Danger>
   Because [confidential treasuries](/confidential-treasuries) are deployed on [near.com](https://near.com/)'s private shard, they are effectively near.com accounts.
