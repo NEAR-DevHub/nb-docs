@@ -56,7 +56,8 @@
           "payments/single-payment",
           "payments/bulk-payment",
           "payments/handling-requests",
-          "swap"
+          "swap",
+          "export-transactions"
         ]
       },
       {
